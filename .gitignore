@@ -1,0 +1,48 @@
+# --- OS / editor files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.vscode/
+.idea/
+
+# --- Office temp / lock files ---
+~$*
+*.tmp
+
+# --- Android / Gradle ---
+*.iml
+.gradle/
+/build/
+app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+*.jks
+*.keystore
+.kotlin/
+
+# --- Firebase: never commit the real config (see google-services.json.example) ---
+google-services.json
+
+# --- Additional public-repository safety ---
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+credentials
+secrets/
+.aws/
+.DS_Store
+Thumbs.db
