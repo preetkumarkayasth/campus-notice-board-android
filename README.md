@@ -45,4 +45,4 @@ The original notes (`docs/ORIGINAL_README.txt`) say the project was written with
 ```
 
 ---
-*Author: Preetkumar Kayasth · BSc Computer Science coursework*
+*Author: Preetkumar Kayasth*
